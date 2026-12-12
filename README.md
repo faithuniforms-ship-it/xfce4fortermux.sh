@@ -1,1 +1,17 @@
 # xfce4fortermux.sh
+
+Run command
+clear
+echo "The owner of these scripts will not be responsible for any unintended problems that may occur whether you edit these scripts or not. It will start in 10 seconds and you have agreed to this. To cancel press Ctrl + C."
+sleep 10
+clear
+termux setup storage
+apt update
+apt upgrade -y
+apt install x11-repo
+apt install xterm -y
+apt install pulseaudio -y
+apt install tigervnc -y
+apt install firefox -y
+apt install xfce4 -y
+vncserver -geometry 1280x768 -xstartup startxfce4
